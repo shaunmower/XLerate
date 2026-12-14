@@ -22,7 +22,7 @@
     },
     {
       "name": "Multiple",
-      "formatCode": "0.0\"x\""
+      "formatCode": "#,##0.0\"x\""
     }
   ],
   "dateFormats": [
