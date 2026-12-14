@@ -1,0 +1,231 @@
+{
+  "numberFormats": [
+    {
+      "name": "Number",
+      "formatCode": "#,##0;(#,##0);\"–\""
+    },
+    {
+      "name": "1 decimal",
+      "formatCode": "#,##0.0;(#,##0.0);\"–\""
+    },
+    {
+      "name": "2 decimals",
+      "formatCode": "#,##0.00;(#,##0.00);\"–\""
+    },
+    {
+      "name": "Currency",
+      "formatCode": "$#,##0.00;$(#,##0.00);\"–\""
+    },
+    {
+      "name": "Percent",
+      "formatCode": "0.0%;(0.0%);\"–\""
+    },
+    {
+      "name": "Multiple",
+      "formatCode": "0.0\"x\""
+    }
+  ],
+  "dateFormats": [
+    {
+      "name": "Month",
+      "formatCode": "mmm-yy"
+    },
+    {
+      "name": "Day",
+      "formatCode": "d mmm"
+    },
+    {
+      "name": "Full date",
+      "formatCode": "d mmm yyyy"
+    },
+    {
+      "name": "Year",
+      "formatCode": "yyyy"
+    }
+  ],
+  "cellFormats": [
+    {
+      "name": "Normal",
+      "fillPattern": "Solid",
+      "fillColor": "#FFFFFF",
+      "borderStyle": "None",
+      "borderColor": "#0D211C",
+      "fontColor": "#0D211C",
+      "fontBold": false,
+      "fontItalic": false,
+      "fontUnderline": false,
+      "fontStrikethrough": false
+    },
+    {
+      "name": "Input",
+      "fillPattern": "Solid",
+      "fillColor": "#FFFFFF",
+      "borderStyle": "Continuous",
+      "borderColor": "#748884",
+      "fontColor": "#557BCE",
+      "fontBold": false,
+      "fontItalic": false,
+      "fontUnderline": false,
+      "fontStrikethrough": false
+    },
+    {
+      "name": "Header or subtotal",
+      "fillPattern": "Solid",
+      "fillColor": "#E4EAE9",
+      "borderStyle": "None",
+      "borderColor": "#0D211C",
+      "fontColor": "#0D211C",
+      "fontBold": true,
+      "fontItalic": false,
+      "fontUnderline": false,
+      "fontStrikethrough": false
+    },
+    {
+      "name": "Check passed",
+      "fillPattern": "Solid",
+      "fillColor": "#E0E9DC",
+      "borderStyle": "None",
+      "borderColor": "#0D211C",
+      "fontColor": "#0D6832",
+      "fontBold": false,
+      "fontItalic": false,
+      "fontUnderline": false,
+      "fontStrikethrough": false
+    },
+    {
+      "name": "Check failed",
+      "fillPattern": "Solid",
+      "fillColor": "#FADECD",
+      "borderStyle": "None",
+      "borderColor": "#0D211C",
+      "fontColor": "#913401",
+      "fontBold": true,
+      "fontItalic": false,
+      "fontUnderline": false,
+      "fontStrikethrough": false
+    },
+    {
+      "name": "To review",
+      "fillPattern": "Solid",
+      "fillColor": "#F2E8CA",
+      "borderStyle": "None",
+      "borderColor": "#0D211C",
+      "fontColor": "#0D211C",
+      "fontBold": false,
+      "fontItalic": false,
+      "fontUnderline": false,
+      "fontStrikethrough": false
+    }
+  ],
+  "textStyles": [
+    {
+      "name": "Heading",
+      "fontName": "General Sans",
+      "fontSize": 14,
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "fontColor": "#0D211C",
+      "fillPattern": "None",
+      "backColor": "#FFFFFF",
+      "borderStyle": "None",
+      "borderTop": false,
+      "borderBottom": false,
+      "borderLeft": false,
+      "borderRight": false
+    },
+    {
+      "name": "Subheading",
+      "fontName": "Switzer",
+      "fontSize": 10,
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "fontColor": "#0D211C",
+      "fillPattern": "None",
+      "backColor": "#FFFFFF",
+      "borderStyle": "Continuous",
+      "borderTop": false,
+      "borderBottom": true,
+      "borderLeft": false,
+      "borderRight": false
+    },
+    {
+      "name": "Subtotal",
+      "fontName": "Switzer",
+      "fontSize": 10,
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "fontColor": "#000000",
+      "fillPattern": "None",
+      "backColor": "#FFFFFF",
+      "borderStyle": "Continuous",
+      "borderTop": true,
+      "borderBottom": false,
+      "borderLeft": false,
+      "borderRight": false
+    },
+    {
+      "name": "Total",
+      "fontName": "Switzer",
+      "fontSize": 10,
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "fontColor": "#000000",
+      "fillPattern": "None",
+      "backColor": "#FFFFFF",
+      "borderStyle": "Continuous",
+      "borderTop": true,
+      "borderBottom": true,
+      "borderLeft": false,
+      "borderRight": false
+    },
+    {
+      "name": "Check",
+      "fontName": "Switzer",
+      "fontSize": 8.5,
+      "bold": false,
+      "italic": true,
+      "underline": false,
+      "fontColor": "#748884",
+      "fillPattern": "None",
+      "backColor": "#FFFFFF",
+      "borderStyle": "None",
+      "borderTop": false,
+      "borderBottom": false,
+      "borderLeft": false,
+      "borderRight": false
+    },
+    {
+      "name": "Normal",
+      "fontName": "Switzer",
+      "fontSize": 10,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "fontColor": "#0D211C",
+      "fillPattern": "None",
+      "backColor": "#FFFFFF",
+      "borderStyle": "None",
+      "borderTop": false,
+      "borderBottom": false,
+      "borderLeft": false,
+      "borderRight": false
+    }
+  ],
+  "autoColorPalette": {
+    "input": "#557BCE",
+    "formula": "#0D211C",
+    "worksheetLink": "#0D211C",
+    "workbookLink": "#0D6832",
+    "external": "#7A3E9D",
+    "hyperlink": "#4A6863",
+    "partialInput": "#8A6A0F"
+  },
+  "trace": {
+    "maxDepth": 10,
+    "safetyLimit": 500
+  }
+}

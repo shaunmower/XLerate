@@ -1,0 +1,78 @@
+diff --git a/XLerate/src/core/formatSettings.ts b/XLerate/src/core/formatSettings.ts
+index b99f2c1..8690266 100644
+--- a/XLerate/src/core/formatSettings.ts
++++ b/XLerate/src/core/formatSettings.ts
+@@ -1,3 +1,4 @@
++import customDefaults from "./customDefaults.json";
+ import { type AutoColorPalette, DEFAULT_AUTO_COLOR_PALETTE } from "./autoColor";
+ import { type CellFormatDefinition, DEFAULT_CELL_FORMATS } from "./cellFormatCycle";
+ import { type DateFormatDefinition, DEFAULT_DATE_FORMATS } from "./dateFormatCycle";
+@@ -254,17 +255,7 @@ export function resolveFormatSettings(raw: unknown): ResolvedFormatSettings {
+ }
+ 
+ export function buildDefaultFormatSettings(): ResolvedFormatSettings {
+-  return {
+-    numberFormats: cloneList(DEFAULT_NUMBER_FORMATS),
+-    dateFormats: cloneList(DEFAULT_DATE_FORMATS),
+-    cellFormats: cloneList(DEFAULT_CELL_FORMATS),
+-    textStyles: cloneList(DEFAULT_TEXT_STYLES),
+-    autoColorPalette: clonePalette(DEFAULT_AUTO_COLOR_PALETTE),
+-    trace: {
+-      maxDepth: DEFAULT_TRACE_MAX_DEPTH,
+-      safetyLimit: DEFAULT_TRACE_SAFETY_LIMIT,
+-    },
+-  };
++  return resolveFormatSettings(customDefaults);
+ }
+ 
+ export function cloneResolvedFormatSettings(settings: ResolvedFormatSettings): ResolvedFormatSettings {
+diff --git a/XLerate/src/taskpane/settingsWorkspace.ts b/XLerate/src/taskpane/settingsWorkspace.ts
+index e4d96bb..93095e9 100644
+--- a/XLerate/src/taskpane/settingsWorkspace.ts
++++ b/XLerate/src/taskpane/settingsWorkspace.ts
+@@ -138,11 +138,13 @@ const COMMON_EXCEL_FONTS = [
+   "Courier New",
+   "Franklin Gothic Book",
+   "Garamond",
++  "General Sans",
+   "Georgia",
+   "Gill Sans MT",
+   "Helvetica",
+   "Lucida Sans Unicode",
+   "Segoe UI",
++  "Switzer",
+   "Tahoma",
+   "Times New Roman",
+   "Trebuchet MS",
+diff --git a/XLerate/tests/formatSettings.spec.ts b/XLerate/tests/formatSettings.spec.ts
+index 78b4f39..0baf299 100644
+--- a/XLerate/tests/formatSettings.spec.ts
++++ b/XLerate/tests/formatSettings.spec.ts
+@@ -1,4 +1,5 @@
+ import { describe, expect, it } from "vitest";
++import customDefaults from "../src/core/customDefaults.json";
+ import { DEFAULT_AUTO_COLOR_PALETTE } from "../src/core/autoColor";
+ import { DEFAULT_CELL_FORMATS } from "../src/core/cellFormatCycle";
+ import { DEFAULT_DATE_FORMATS } from "../src/core/dateFormatCycle";
+@@ -14,19 +15,8 @@ import { DEFAULT_TRACE_MAX_DEPTH, DEFAULT_TRACE_SAFETY_LIMIT } from "../src/core
+ 
+ describe("format settings store", () => {
+   it("falls back to defaults when settings are missing or invalid", () => {
+-    const missing = resolveFormatSettings(undefined);
+-    expect(missing.numberFormats).toEqual(DEFAULT_NUMBER_FORMATS);
+-    expect(missing.dateFormats).toEqual(DEFAULT_DATE_FORMATS);
+-    expect(missing.cellFormats).toEqual(DEFAULT_CELL_FORMATS);
+-    expect(missing.textStyles).toEqual(DEFAULT_TEXT_STYLES);
+-    expect(missing.autoColorPalette).toEqual(DEFAULT_AUTO_COLOR_PALETTE);
+-    expect(missing.trace).toEqual({
+-      maxDepth: DEFAULT_TRACE_MAX_DEPTH,
+-      safetyLimit: DEFAULT_TRACE_SAFETY_LIMIT,
+-    });
+-
+-    const invalidJson = resolveFormatSettings("{invalid json");
+-    expect(invalidJson.numberFormats).toEqual(DEFAULT_NUMBER_FORMATS);
++    expect(resolveFormatSettings(undefined)).toEqual(customDefaults);
++    expect(resolveFormatSettings("{invalid json")).toEqual(customDefaults);
+   });
+ 
+   it("accepts valid custom settings from JSON string", () => {

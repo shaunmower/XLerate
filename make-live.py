@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Copy a reviewed XLerate build into this branch with our address, add-in ID and CSP.
 Usage: python3 -I make-live.py <path to XLerate/dist>"""
-import pathlib, shutil, sys
+import json, pathlib, shutil, sys
 
 OLD_HOST, NEW_HOST = "https://omegarhovega.github.io", "https://shaunmower.github.io"
 OLD_ID, NEW_ID = "e3afbfd8-06fa-47f9-a862-bdc61ed6e9bf", "f2a841eb-7ee8-4c95-97f7-aa9557750e33"
@@ -19,8 +19,15 @@ def swap(text, old, new):
     return text.replace(old, new)
 
 dist, out = pathlib.Path(sys.argv[1]).resolve(), pathlib.Path(__file__).resolve().parent
+settings = json.loads((out / "xlerate-settings.json").read_text())
+script = (dist / "taskpane.js").read_text()
+for item in settings["numberFormats"] + settings["cellFormats"] + settings["textStyles"]:
+    if item["name"] not in script or item.get("fontName", "") not in script:
+        sys.exit(f"Our default settings are not in this build: {item['name']}")
+
 for old in out.iterdir():  # remove the previous build, keep our own files
-    if old.name in {".git", ".nojekyll", "LICENSE", "README.md", "make-live.py"}:
+    if old.name in {".git", ".nojekyll", "LICENSE", "README.md", "make-live.py",
+                    "custom-defaults.patch", "xlerate-settings.json"}:
         continue
     shutil.rmtree(old) if old.is_dir() else old.unlink()
 for src in dist.iterdir():
