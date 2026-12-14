@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import customDefaults from "../src/core/customDefaults.json";
 import { DEFAULT_AUTO_COLOR_PALETTE } from "../src/core/autoColor";
 import { DEFAULT_CELL_FORMATS } from "../src/core/cellFormatCycle";
 import { DEFAULT_DATE_FORMATS } from "../src/core/dateFormatCycle";
@@ -14,19 +15,8 @@ import { DEFAULT_TRACE_MAX_DEPTH, DEFAULT_TRACE_SAFETY_LIMIT } from "../src/core
 
 describe("format settings store", () => {
   it("falls back to defaults when settings are missing or invalid", () => {
-    const missing = resolveFormatSettings(undefined);
-    expect(missing.numberFormats).toEqual(DEFAULT_NUMBER_FORMATS);
-    expect(missing.dateFormats).toEqual(DEFAULT_DATE_FORMATS);
-    expect(missing.cellFormats).toEqual(DEFAULT_CELL_FORMATS);
-    expect(missing.textStyles).toEqual(DEFAULT_TEXT_STYLES);
-    expect(missing.autoColorPalette).toEqual(DEFAULT_AUTO_COLOR_PALETTE);
-    expect(missing.trace).toEqual({
-      maxDepth: DEFAULT_TRACE_MAX_DEPTH,
-      safetyLimit: DEFAULT_TRACE_SAFETY_LIMIT,
-    });
-
-    const invalidJson = resolveFormatSettings("{invalid json");
-    expect(invalidJson.numberFormats).toEqual(DEFAULT_NUMBER_FORMATS);
+    expect(resolveFormatSettings(undefined)).toEqual(customDefaults);
+    expect(resolveFormatSettings("{invalid json")).toEqual(customDefaults);
   });
 
   it("accepts valid custom settings from JSON string", () => {

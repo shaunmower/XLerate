@@ -1,3 +1,4 @@
+import customDefaults from "./customDefaults.json";
 import { type AutoColorPalette, DEFAULT_AUTO_COLOR_PALETTE } from "./autoColor";
 import { type CellFormatDefinition, DEFAULT_CELL_FORMATS } from "./cellFormatCycle";
 import { type DateFormatDefinition, DEFAULT_DATE_FORMATS } from "./dateFormatCycle";
@@ -254,17 +255,7 @@ export function resolveFormatSettings(raw: unknown): ResolvedFormatSettings {
 }
 
 export function buildDefaultFormatSettings(): ResolvedFormatSettings {
-  return {
-    numberFormats: cloneList(DEFAULT_NUMBER_FORMATS),
-    dateFormats: cloneList(DEFAULT_DATE_FORMATS),
-    cellFormats: cloneList(DEFAULT_CELL_FORMATS),
-    textStyles: cloneList(DEFAULT_TEXT_STYLES),
-    autoColorPalette: clonePalette(DEFAULT_AUTO_COLOR_PALETTE),
-    trace: {
-      maxDepth: DEFAULT_TRACE_MAX_DEPTH,
-      safetyLimit: DEFAULT_TRACE_SAFETY_LIMIT,
-    },
-  };
+  return resolveFormatSettings(customDefaults);
 }
 
 export function cloneResolvedFormatSettings(settings: ResolvedFormatSettings): ResolvedFormatSettings {
