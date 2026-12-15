@@ -147,65 +147,281 @@
                   <bt:Image size="32" resid="FmtGrpIc.32x32"/>
                   <bt:Image size="80" resid="FmtGrpIc.80x80"/>
                 </Icon>
-                <Control xsi:type="Button" id="CycleNumBtn">
-                  <Label resid="CycleNumBtn.Label"/>
+                <Control xsi:type="Menu" id="CycleNumMenu">
+                  <Label resid="CycleNumMenu.Label"/>
                   <Supertip>
-                    <Title resid="CycleNumBtn.Label"/>
-                    <Description resid="CycleNumBtn.Tooltip"/>
+                    <Title resid="CycleNumMenu.Label"/>
+                    <Description resid="CycleNumMenu.Tooltip"/>
                   </Supertip>
                   <Icon>
                     <bt:Image size="16" resid="CycNumIc.16x16"/>
                     <bt:Image size="32" resid="CycNumIc.32x32"/>
                     <bt:Image size="80" resid="CycNumIc.80x80"/>
                   </Icon>
-                  <Action xsi:type="ExecuteFunction">
-                    <FunctionName>runCycleNumberFormat</FunctionName>
-                  </Action>
+                  <Items>
+                    <Item id="numberFormats1">
+                      <Label resid="numberFormats1.Label"/>
+                      <Supertip>
+                        <Title resid="numberFormats1.Label"/>
+                        <Description resid="CycleNumItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>numberFormats1</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="numberFormats2">
+                      <Label resid="numberFormats2.Label"/>
+                      <Supertip>
+                        <Title resid="numberFormats2.Label"/>
+                        <Description resid="CycleNumItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>numberFormats2</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="numberFormats3">
+                      <Label resid="numberFormats3.Label"/>
+                      <Supertip>
+                        <Title resid="numberFormats3.Label"/>
+                        <Description resid="CycleNumItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>numberFormats3</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="numberFormats4">
+                      <Label resid="numberFormats4.Label"/>
+                      <Supertip>
+                        <Title resid="numberFormats4.Label"/>
+                        <Description resid="CycleNumItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>numberFormats4</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="numberFormats5">
+                      <Label resid="numberFormats5.Label"/>
+                      <Supertip>
+                        <Title resid="numberFormats5.Label"/>
+                        <Description resid="CycleNumItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>numberFormats5</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="numberFormats6">
+                      <Label resid="numberFormats6.Label"/>
+                      <Supertip>
+                        <Title resid="numberFormats6.Label"/>
+                        <Description resid="CycleNumItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>numberFormats6</FunctionName>
+                      </Action>
+                    </Item>
+                  </Items>
                 </Control>
-                <Control xsi:type="Button" id="CycleDateBtn">
-                  <Label resid="CycleDateBtn.Label"/>
+                <Control xsi:type="Menu" id="CycleDateMenu">
+                  <Label resid="CycleDateMenu.Label"/>
                   <Supertip>
-                    <Title resid="CycleDateBtn.Label"/>
-                    <Description resid="CycleDateBtn.Tooltip"/>
+                    <Title resid="CycleDateMenu.Label"/>
+                    <Description resid="CycleDateMenu.Tooltip"/>
                   </Supertip>
                   <Icon>
                     <bt:Image size="16" resid="CycDateIc.16x16"/>
                     <bt:Image size="32" resid="CycDateIc.32x32"/>
                     <bt:Image size="80" resid="CycDateIc.80x80"/>
                   </Icon>
-                  <Action xsi:type="ExecuteFunction">
-                    <FunctionName>runCycleDateFormat</FunctionName>
-                  </Action>
+                  <Items>
+                    <Item id="dateFormats1">
+                      <Label resid="dateFormats1.Label"/>
+                      <Supertip>
+                        <Title resid="dateFormats1.Label"/>
+                        <Description resid="CycleDateItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>dateFormats1</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="dateFormats2">
+                      <Label resid="dateFormats2.Label"/>
+                      <Supertip>
+                        <Title resid="dateFormats2.Label"/>
+                        <Description resid="CycleDateItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>dateFormats2</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="dateFormats3">
+                      <Label resid="dateFormats3.Label"/>
+                      <Supertip>
+                        <Title resid="dateFormats3.Label"/>
+                        <Description resid="CycleDateItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>dateFormats3</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="dateFormats4">
+                      <Label resid="dateFormats4.Label"/>
+                      <Supertip>
+                        <Title resid="dateFormats4.Label"/>
+                        <Description resid="CycleDateItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>dateFormats4</FunctionName>
+                      </Action>
+                    </Item>
+                  </Items>
                 </Control>
-                <Control xsi:type="Button" id="CycleCellBtn">
-                  <Label resid="CycleCellBtn.Label"/>
+                <Control xsi:type="Menu" id="CycleCellMenu">
+                  <Label resid="CycleCellMenu.Label"/>
                   <Supertip>
-                    <Title resid="CycleCellBtn.Label"/>
-                    <Description resid="CycleCellBtn.Tooltip"/>
+                    <Title resid="CycleCellMenu.Label"/>
+                    <Description resid="CycleCellMenu.Tooltip"/>
                   </Supertip>
                   <Icon>
                     <bt:Image size="16" resid="CycCellIc.16x16"/>
                     <bt:Image size="32" resid="CycCellIc.32x32"/>
                     <bt:Image size="80" resid="CycCellIc.80x80"/>
                   </Icon>
-                  <Action xsi:type="ExecuteFunction">
-                    <FunctionName>runCycleCellFormat</FunctionName>
-                  </Action>
+                  <Items>
+                    <Item id="cellFormats1">
+                      <Label resid="cellFormats1.Label"/>
+                      <Supertip>
+                        <Title resid="cellFormats1.Label"/>
+                        <Description resid="CycleCellItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>cellFormats1</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="cellFormats2">
+                      <Label resid="cellFormats2.Label"/>
+                      <Supertip>
+                        <Title resid="cellFormats2.Label"/>
+                        <Description resid="CycleCellItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>cellFormats2</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="cellFormats3">
+                      <Label resid="cellFormats3.Label"/>
+                      <Supertip>
+                        <Title resid="cellFormats3.Label"/>
+                        <Description resid="CycleCellItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>cellFormats3</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="cellFormats4">
+                      <Label resid="cellFormats4.Label"/>
+                      <Supertip>
+                        <Title resid="cellFormats4.Label"/>
+                        <Description resid="CycleCellItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>cellFormats4</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="cellFormats5">
+                      <Label resid="cellFormats5.Label"/>
+                      <Supertip>
+                        <Title resid="cellFormats5.Label"/>
+                        <Description resid="CycleCellItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>cellFormats5</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="cellFormats6">
+                      <Label resid="cellFormats6.Label"/>
+                      <Supertip>
+                        <Title resid="cellFormats6.Label"/>
+                        <Description resid="CycleCellItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>cellFormats6</FunctionName>
+                      </Action>
+                    </Item>
+                  </Items>
                 </Control>
-                <Control xsi:type="Button" id="CycleTextBtn">
-                  <Label resid="CycleTextBtn.Label"/>
+                <Control xsi:type="Menu" id="CycleTextMenu">
+                  <Label resid="CycleTextMenu.Label"/>
                   <Supertip>
-                    <Title resid="CycleTextBtn.Label"/>
-                    <Description resid="CycleTextBtn.Tooltip"/>
+                    <Title resid="CycleTextMenu.Label"/>
+                    <Description resid="CycleTextMenu.Tooltip"/>
                   </Supertip>
                   <Icon>
                     <bt:Image size="16" resid="CycTextIc.16x16"/>
                     <bt:Image size="32" resid="CycTextIc.32x32"/>
                     <bt:Image size="80" resid="CycTextIc.80x80"/>
                   </Icon>
-                  <Action xsi:type="ExecuteFunction">
-                    <FunctionName>runCycleTextStyle</FunctionName>
-                  </Action>
+                  <Items>
+                    <Item id="textStyles1">
+                      <Label resid="textStyles1.Label"/>
+                      <Supertip>
+                        <Title resid="textStyles1.Label"/>
+                        <Description resid="CycleTextItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>textStyles1</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="textStyles2">
+                      <Label resid="textStyles2.Label"/>
+                      <Supertip>
+                        <Title resid="textStyles2.Label"/>
+                        <Description resid="CycleTextItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>textStyles2</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="textStyles3">
+                      <Label resid="textStyles3.Label"/>
+                      <Supertip>
+                        <Title resid="textStyles3.Label"/>
+                        <Description resid="CycleTextItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>textStyles3</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="textStyles4">
+                      <Label resid="textStyles4.Label"/>
+                      <Supertip>
+                        <Title resid="textStyles4.Label"/>
+                        <Description resid="CycleTextItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>textStyles4</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="textStyles5">
+                      <Label resid="textStyles5.Label"/>
+                      <Supertip>
+                        <Title resid="textStyles5.Label"/>
+                        <Description resid="CycleTextItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>textStyles5</FunctionName>
+                      </Action>
+                    </Item>
+                    <Item id="textStyles6">
+                      <Label resid="textStyles6.Label"/>
+                      <Supertip>
+                        <Title resid="textStyles6.Label"/>
+                        <Description resid="CycleTextItem.Tooltip"/>
+                      </Supertip>
+                      <Action xsi:type="ExecuteFunction">
+                        <FunctionName>textStyles6</FunctionName>
+                      </Action>
+                    </Item>
+                  </Items>
                 </Control>
                 <Control xsi:type="Button" id="AutoColorBtn">
                   <Label resid="AutoColorBtn.Label"/>
@@ -322,11 +538,33 @@
         <bt:String id="SmartFillBtn.Label" DefaultValue="Smart Fill Right"/>
         <bt:String id="InsertCagrBtn.Label" DefaultValue="Insert CAGR"/>
         <bt:String id="ConsistencyBtn.Label" DefaultValue="Horizontal Check"/>
-        <bt:String id="CycleNumBtn.Label" DefaultValue="Cycle Number"/>
-        <bt:String id="CycleDateBtn.Label" DefaultValue="Cycle Date"/>
-        <bt:String id="CycleCellBtn.Label" DefaultValue="Cycle Cell"/>
-        <bt:String id="CycleTextBtn.Label" DefaultValue="Cycle Text Style"/>
         <bt:String id="AutoColorBtn.Label" DefaultValue="Auto-color"/>
+        <bt:String id="CycleNumMenu.Label" DefaultValue="Number Formats"/>
+        <bt:String id="numberFormats1.Label" DefaultValue="Number"/>
+        <bt:String id="numberFormats2.Label" DefaultValue="1 decimal"/>
+        <bt:String id="numberFormats3.Label" DefaultValue="2 decimals"/>
+        <bt:String id="numberFormats4.Label" DefaultValue="Currency"/>
+        <bt:String id="numberFormats5.Label" DefaultValue="Percent"/>
+        <bt:String id="numberFormats6.Label" DefaultValue="Multiple"/>
+        <bt:String id="CycleDateMenu.Label" DefaultValue="Date Formats"/>
+        <bt:String id="dateFormats1.Label" DefaultValue="Month"/>
+        <bt:String id="dateFormats2.Label" DefaultValue="Day"/>
+        <bt:String id="dateFormats3.Label" DefaultValue="Full date"/>
+        <bt:String id="dateFormats4.Label" DefaultValue="Year"/>
+        <bt:String id="CycleCellMenu.Label" DefaultValue="Cell Formats"/>
+        <bt:String id="cellFormats1.Label" DefaultValue="Normal"/>
+        <bt:String id="cellFormats2.Label" DefaultValue="Input"/>
+        <bt:String id="cellFormats3.Label" DefaultValue="Header or subtotal"/>
+        <bt:String id="cellFormats4.Label" DefaultValue="Check passed"/>
+        <bt:String id="cellFormats5.Label" DefaultValue="Check failed"/>
+        <bt:String id="cellFormats6.Label" DefaultValue="To review"/>
+        <bt:String id="CycleTextMenu.Label" DefaultValue="Text Formats"/>
+        <bt:String id="textStyles1.Label" DefaultValue="Heading"/>
+        <bt:String id="textStyles2.Label" DefaultValue="Subheading"/>
+        <bt:String id="textStyles3.Label" DefaultValue="Subtotal"/>
+        <bt:String id="textStyles4.Label" DefaultValue="Total"/>
+        <bt:String id="textStyles5.Label" DefaultValue="Check"/>
+        <bt:String id="textStyles6.Label" DefaultValue="Normal"/>
       </bt:ShortStrings>
       <bt:LongStrings>
         <bt:String id="GetStarted.Description" DefaultValue="Open the XLerate tab to run modeling commands, or choose Show Task Pane to edit workbook settings."/>
@@ -337,11 +575,15 @@
         <bt:String id="SmartFillBtn.Tooltip" DefaultValue="Fill the active cell's formula to the right, bounded by the values in the three rows above the active row."/>
         <bt:String id="InsertCagrBtn.Tooltip" DefaultValue="Insert a CAGR formula into the selected cell using the contiguous numeric series immediately to its left."/>
         <bt:String id="ConsistencyBtn.Tooltip" DefaultValue="Mark formulas in the selection as consistent (green) or inconsistent (red) with their horizontal neighbors. Ctrl+Z removes the marks."/>
-        <bt:String id="CycleNumBtn.Tooltip" DefaultValue="Cycle the selection through the configured number-format presets."/>
-        <bt:String id="CycleDateBtn.Tooltip" DefaultValue="Cycle the selection through the configured date-format presets."/>
-        <bt:String id="CycleCellBtn.Tooltip" DefaultValue="Cycle the selection through cell-format presets (Normal, Inputs, Good, Bad, Important)."/>
-        <bt:String id="CycleTextBtn.Tooltip" DefaultValue="Cycle the selection through text-style presets (Heading, Subheading, Sum, Normal)."/>
         <bt:String id="AutoColorBtn.Tooltip" DefaultValue="Color-code values in the selection by content type: blue for numeric inputs, green for cross-sheet references, orange for hyperlinks, black for local formulas."/>
+        <bt:String id="CycleNumMenu.Tooltip" DefaultValue="Choose a number format for the selection. The current one is greyed out."/>
+        <bt:String id="CycleNumItem.Tooltip" DefaultValue="Apply this number format to the selection."/>
+        <bt:String id="CycleDateMenu.Tooltip" DefaultValue="Choose a date format for the selection. The current one is greyed out."/>
+        <bt:String id="CycleDateItem.Tooltip" DefaultValue="Apply this date format to the selection."/>
+        <bt:String id="CycleCellMenu.Tooltip" DefaultValue="Choose a cell format for the selection. The current one is greyed out."/>
+        <bt:String id="CycleCellItem.Tooltip" DefaultValue="Apply this cell format to the selection."/>
+        <bt:String id="CycleTextMenu.Tooltip" DefaultValue="Choose a text style for the selection. The current one is greyed out."/>
+        <bt:String id="CycleTextItem.Tooltip" DefaultValue="Apply this text style to the selection."/>
       </bt:LongStrings>
     </Resources>
   </VersionOverrides>
